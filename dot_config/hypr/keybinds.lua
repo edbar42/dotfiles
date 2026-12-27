@@ -18,7 +18,6 @@ hl.bind(mainMod .. " + C", hl.dsp.exec_cmd("obsidian"))
 hl.bind(mainMod .. " + G", hl.dsp.exec_cmd(CLI_FILE_MANAGER))
 hl.bind(mainMod .. " + N", hl.dsp.exec_cmd(FILE_MANAGER))
 hl.bind(mainMod .. " + A", hl.dsp.exec_cmd("env GDK_BACKEND=x11 keepassxc"))
-hl.bind(mainMod .. " + S", hl.dsp.exec_cmd("rider"))
 o.bind("Print", "Screenshot", "omarchy-capture-screenshot")
 hl.bind(mainMod .. " + D", hl.dsp.exec_cmd(QUICKSHELL_LAUNCHER))
 hl.bind(mainMod .. " + U", hl.dsp.exec_cmd("ghostty -e oxker"))
@@ -33,7 +32,7 @@ hl.bind(mainMod .. " + SHIFT + Q", hl.dsp.exec_cmd("omarchy-shell shell summon o
 hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + SHIFT + J", hl.dsp.layout("togglesplit"))
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ mode = "fullscreen" }))
-hl.bind(mainMod .. " + Z", hl.dsp.exec_cmd("hyprlock-wal"))
+o.rebind("SUPER + Z", "Lock screen", '"$HOME/.bin/hyprlock-wal" || exec hyprlock')
 
 -- i3 like resize mode
 hl.bind(mainMod .. " + R", hl.dsp.submap("resize"))
